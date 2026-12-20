@@ -59,7 +59,7 @@ To set up the project environment on your local machine, perform the following s
    ```bash
    cd baseconverter-webapp
    ```
-2. Install NPM packages:
+3. Install NPM packages:
    ```bash
    npm install
    ```
